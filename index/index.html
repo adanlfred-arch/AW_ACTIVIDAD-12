@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia Digital</title>
+    <link rel="stylesheet" href="Css/Style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+     
+        <div class="panel">
+            <h2>Operaciones</h2>
+
+            <h3>Depositar dinero</h3>
+            <select id="montoDeposito">
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+            <button id="btnDepositar">Depositar</button>
+
+            <h3>Retirar dinero</h3>
+            <input type="number" id="montoRetiro" placeholder="Cantidad">
+            <button id="btnRetirar">Retirar</button>
+        </div>
+
+     
+        <div class="panel">
+            <h2>Informacion</h2>
+
+            <h3>Saldo actual</h3>
+            <p id="saldo">$0</p>
+
+            <h3>Movimientos</h3>
+            <div id="listaMovimientos"></div>
+        </div>
+
+    </div>
+
+    <script src="js/miScrpt.js"></script>
+
+</body>
+</html>
